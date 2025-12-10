@@ -1,0 +1,191 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Effervescence People - Social Media Page</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        background: #f8f3e4;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        color: #111;
+    }
+
+    .header {
+        background: #7a0000;
+        color: white;
+        text-align: center;
+        padding: 25px 0;
+        font-family: "Cabin Sketch", sans-serif;
+    }
+
+    .header h1 {
+        font-size: 45px;
+        margin: 0;
+        color: #ffdd55;
+    }
+
+    .profile-container {
+        width: 900px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 12px;
+        padding: 40px;
+        box-shadow: 0px 0px 20px rgba(0,0,0,0.15);
+    }
+
+    .band-info {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .band-pfp {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        margin: 0 auto 15px;
+        border: 5px solid #ffdd55;
+        overflow: hidden;
+    }
+
+    .band-pfp img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .band-info h2 {
+        font-family: "Cabin Sketch", sans-serif;
+        font-size: 35px;
+        color: #7a0000;
+    }
+
+    .handle {
+        color: #555;
+        margin: 5px 0 10px;
+    }
+
+    .counts {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        font-family: "Cabin Sketch";
+        color: #7a0000;
+        margin-top: 10px;
+    }
+
+    .section-title {
+        font-family: "Cabin Sketch";
+        font-size: 28px;
+        color: #7a0000;
+        border-bottom: 2px solid #ffdd55;
+        padding-bottom: 8px;
+        margin: 30px 0 20px;
+    }
+
+    .posts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .post-card {
+        background: #f8f3e4;
+        border: 2px solid #7a0000;
+        border-radius: 10px;
+        padding: 10px;
+        text-align: center;
+        box-shadow: 3px 3px 0px #7a0000;
+        cursor: pointer;
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .post-image img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .post-title {
+        font-family: "Cabin Sketch";
+        font-size: 20px;
+        color: #7a0000;
+        margin-bottom: 5px;
+    }
+
+    .post-tag {
+        font-size: 14px;
+        color: #333;
+        background: #ffdd55;
+        padding: 4px 8px;
+        display: inline-block;
+        border-radius: 4px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Effervescence People</h1>
+</div>
+
+<div class="profile-container">
+
+    <div class="band-info">
+        <div class="band-pfp">
+            <img src="band photo.png" alt="Band Profile">
+        </div>
+        <h2>Effervescence People</h2>
+        <div class="handle">@effervescence.people</div>
+
+        <div class="counts">
+            <span><strong>3</strong> Posts</span>
+            <span><strong>370k</strong> Followers</span>
+            <span><strong>102</strong> Following</span>
+        </div>
+    </div>
+
+    <div class="section-title">Latest Posts</div>
+
+    <div class="posts">
+
+        <a href="post1.html" class="post-card">
+            <div class="post-image">
+                <img src="t-shirt designs.jpg" alt="Post 1">
+            </div>
+            <div class="post-title">New Merch Drop</div>
+            <div class="post-tag">T-Shirts Designs</div>
+        </a>
+
+        <a href="post2.html" class="post-card">
+            <div class="post-image">
+                <img src="posters.jpg" alt="Post 2">
+            </div>
+            <div class="post-title">New Tour Announcement</div>
+            <div class="post-tag">2025 Tour Dates</div>
+        </a>
+
+        <a href="post3.html" class="post-card">
+            <div class="post-image">
+                <img src="album announcement.jpg" alt="Post 3">
+            </div>
+            <div class="post-title">Album Release</div>
+            <div class="post-tag">“Mystery of Love” Out Now</div>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

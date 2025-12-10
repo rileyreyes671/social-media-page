@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>New Tour Announcement - Effervescence People</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    background: #f8f3e4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #111;
+}
+
+.container {
+    width: 700px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+    font-family: "Cabin Sketch";
+    color: #7a0000;
+    margin-bottom: 5px;
+}
+
+.tag {
+    background: #ffdd55;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.post-image img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.likes {
+    font-family: "Cabin Sketch";
+    font-size: 18px;
+    color: #7a0000;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+.comments-section {
+    margin-top: 20px;
+}
+
+.comment {
+    background: #f3e9d0;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #7a0000;
+    font-family: "Cabin Sketch";
+    font-size: 20px;
+    text-decoration: none;
+}
+</style>
+
+<script>
+function likePost() {
+    const likeCount = document.getElementById("likes");
+    let number = parseInt(likeCount.innerText);
+    likeCount.innerText = number + 1;
+}
+</script>
+</head>
+<body>
+
+<div class="container">
+    <div class="post-image">
+        <img src="posters.jpg" alt="New Tour Announcement">
+    </div>
+
+    <h1>New Tour Announcement</h1>
+    <div class="tag">2025 Tour Dates</div>
+
+    <div class="likes" onclick="likePost()">❤️ <span id="likes">200,340</span> likes</div>
+
+    <p>
+        Effervescence People are hitting the road! Check out our full list of tour dates and grab your tickets before they sell out.
+    </p>
+
+    <div class="comments-section">
+        <h2 style="font-family:'Cabin Sketch'; color:#7a0000;">Comments</h2>
+        <div class="comment"><strong>@supertunatrading:</strong> Can’t wait to see you live! 😍</div>
+        <div class="comment"><strong>@theblueadc:</strong> Got my tickets already!</div>
+        <div class="comment"><strong>@pokiekrys:</strong> I am so excited!</div>
+    </div>
+
+    <a href="Social-Media-Page.html" class="back">← Back to Feed</a>
+</div>
+
+</body>
+</html>
